@@ -98,7 +98,7 @@ const Choose = () => {
           {/* Right Image */}
           <div className="flex-1 flex justify-center md:justify-end">
             <img
-              src="public/home-why-1.webp"
+              src="/home-why-1.webp"
               alt="why choose"
               className="w-full md:w-[420px] lg:w-[550px] rounded-2xl shadow-lg object-cover"
             />
@@ -124,7 +124,7 @@ const Choose = () => {
     {/* Left Image */}
     <div className="flex-1 flex justify-center md:justify-start">
       <img
-        src="public/home-why-2.webp"
+        src="/home-why-2.webp"
         alt="portfolio"
         className="w-full md:w-[420px] lg:w-[550px] rounded-2xl shadow-lg object-cover"
       />
@@ -152,7 +152,7 @@ const Choose = () => {
           {/* Right Image */}
           <div className="flex-1 flex justify-center md:justify-end">
             <img
-              src="public/home-why-3.webp"
+              src="/home-why-3.webp"
               alt="ai tools"
               className="w-full md:w-[420px] lg:w-[550px] rounded-2xl shadow-lg object-cover"
             />

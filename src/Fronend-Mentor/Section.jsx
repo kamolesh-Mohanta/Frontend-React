@@ -104,7 +104,7 @@ const Section = () => {
           <div className="flex justify-between items-center">
             <div className="flex items-center">
               <img
-                src="public/man-3.jpg"
+                src="/man-3.jpg"
                 alt="Kevin Powell"
                 className="w-14 h-14 rounded-full object-cover"
               />
@@ -130,7 +130,7 @@ const Section = () => {
           <div className="flex justify-between items-center">
             <div className="flex items-center">
               <img
-                src="public/man-1.jpg"
+                src="/man-1.jpg"
                 alt="Jessica Chan"
                 className="w-14 h-14 rounded-full object-cover"
               />
@@ -156,21 +156,21 @@ const Section = () => {
       <div className="grid grid-cols-2 md:grid-cols-3 gap-6 place-items-center">
         <div className="bg-zinc-200 flex justify-center items-center w-full h-28 rounded-2xl p-4 hover:scale-105 transition-all duration-300">
           <img
-            src="public/logo-css-tricks.svg"
+            src="/logo-css-tricks.svg"
             alt="CSS Tricks"
             className="max-h-12"
           />
         </div>
         <div className="bg-zinc-200 flex justify-center items-center w-full h-28 rounded-2xl p-4 hover:scale-105 transition-all duration-300">
           <img
-            src="public/logo-stack-overflow.svg"
+            src="/logo-stack-overflow.svg"
             alt="Stack Overflow"
             className="max-h-12"
           />
         </div>
         <div className="bg-zinc-200 flex justify-center items-center w-full h-28 rounded-2xl p-4 hover:scale-105 transition-all duration-300 md:col-span-1 col-span-2">
           <img
-            src="public/logo-product-hunt.svg"
+            src="/logo-product-hunt.svg"
             alt="Product Hunt"
             className="max-h-12"
           />
