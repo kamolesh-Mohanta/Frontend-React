@@ -42,7 +42,7 @@ import HomeHero from '../assets/home-hero.webp'
 const Header = () => {
   return (
     <section className="bg-gray-100 min-h-screen flex items-center">
-      <div className="max-w-7xl mx-auto flex flex-col-reverse md:flex-row items-center justify-between px-6 md:px-12 lg:px-10 py-12 gap-10">
+      <div className="max-w-7xl mx-auto flex flex-col-reverse md:flex-row items-center justify-between px-6 md:px-12 lg:px-10 py-8 gap-10">
         {/* ===== Left Content ===== */}
         <div className="text-center md:text-left md:w-1/2">
           <h1 className="text-2xl md:text-3xl font-semibold text-gray-800">
