@@ -53,6 +53,7 @@
 
 
 import React from "react";
+import Home from '../assets/home.webp'
 
 const Work = () => {
   return (
@@ -128,7 +129,7 @@ const Work = () => {
         {/* ===== Right Image Section ===== */}
         <div className="flex-1 w-full flex justify-center md:justify-end">
           <img
-            src="/home.webp"
+            src={Home}
             alt="How it works illustration"
             className="w-full md:w-[450px] lg:w-[600px] rounded-2xl shadow-xl object-cover"
           />

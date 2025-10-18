@@ -72,6 +72,9 @@
 
 
 import React from "react";
+import Home1 from '../assets/home-why-1.webp'
+import Home2 from '../assets/home-why-2.webp'
+import Home3 from '../assets/home-why-3.webp'
 
 const Choose = () => {
   return (
@@ -98,7 +101,7 @@ const Choose = () => {
           {/* Right Image */}
           <div className="flex-1 flex justify-center md:justify-end">
             <img
-              src="/home-why-1.webp"
+              src={Home1}
               alt="why choose"
               className="w-full md:w-[420px] lg:w-[550px] rounded-2xl shadow-lg object-cover"
             />
@@ -124,7 +127,7 @@ const Choose = () => {
     {/* Left Image */}
     <div className="flex-1 flex justify-center md:justify-start">
       <img
-        src="/home-why-2.webp"
+        src={Home2}
         alt="portfolio"
         className="w-full md:w-[420px] lg:w-[550px] rounded-2xl shadow-lg object-cover"
       />
@@ -152,7 +155,7 @@ const Choose = () => {
           {/* Right Image */}
           <div className="flex-1 flex justify-center md:justify-end">
             <img
-              src="/home-why-3.webp"
+              src={Home3}
               alt="ai tools"
               className="w-full md:w-[420px] lg:w-[550px] rounded-2xl shadow-lg object-cover"
             />

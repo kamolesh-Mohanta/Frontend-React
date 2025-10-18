@@ -78,6 +78,7 @@
 import React, { useState } from "react";
 import { FaGithub } from "react-icons/fa";
 import { IoMenu } from "react-icons/io5";
+import Mobile from '../assets/logo-mobile.svg'
 
 const About = () => {
   const [visible, setVisible] = useState(false);
@@ -88,7 +89,7 @@ const About = () => {
         {/* ===== Left Side: Logo + Name ===== */}
         <div className="flex items-center gap-3">
           <img
-            src="/logo-mobile.svg"
+            src={Mobile}
             alt="Frontend Mentor"
             className="w-10 h-10 md:w-12 md:h-12 rounded-md"
           />

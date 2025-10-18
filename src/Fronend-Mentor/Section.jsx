@@ -64,6 +64,12 @@
 
 import React from "react";
 import { FaQuoteRight } from "react-icons/fa";
+import ManImage from '../assets/man-3.jpg'
+import ManImage2 from '../assets/man-1.jpg'
+import Logo1 from '../assets/logo-css-tricks.svg'
+import Logo2 from '../assets/logo-stack-overflow.svg'
+import Logo3 from '../assets/logo-product-hunt.svg'
+
 
 const Section = () => {
   return (
@@ -104,7 +110,7 @@ const Section = () => {
           <div className="flex justify-between items-center">
             <div className="flex items-center">
               <img
-                src="/man-3.jpg"
+                src={ManImage}
                 alt="Kevin Powell"
                 className="w-14 h-14 rounded-full object-cover"
               />
@@ -130,7 +136,7 @@ const Section = () => {
           <div className="flex justify-between items-center">
             <div className="flex items-center">
               <img
-                src="/man-1.jpg"
+                src={ManImage2}
                 alt="Jessica Chan"
                 className="w-14 h-14 rounded-full object-cover"
               />
@@ -156,21 +162,21 @@ const Section = () => {
       <div className="grid grid-cols-2 md:grid-cols-3 gap-6 place-items-center">
         <div className="bg-zinc-200 flex justify-center items-center w-full h-28 rounded-2xl p-4 hover:scale-105 transition-all duration-300">
           <img
-            src="/logo-css-tricks.svg"
+            src={Logo1}
             alt="CSS Tricks"
             className="max-h-12"
           />
         </div>
         <div className="bg-zinc-200 flex justify-center items-center w-full h-28 rounded-2xl p-4 hover:scale-105 transition-all duration-300">
           <img
-            src="/logo-stack-overflow.svg"
+            src={Logo2}
             alt="Stack Overflow"
             className="max-h-12"
           />
         </div>
         <div className="bg-zinc-200 flex justify-center items-center w-full h-28 rounded-2xl p-4 hover:scale-105 transition-all duration-300 md:col-span-1 col-span-2">
           <img
-            src="/logo-product-hunt.svg"
+            src={Logo3}
             alt="Product Hunt"
             className="max-h-12"
           />
